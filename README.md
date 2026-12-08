@@ -26,12 +26,12 @@ Excel (source data), Power Query (data cleaning and transformation), Power BI wi
 - The research paper PDF and executive summary PDF.
 - The dashboard PDF.
 
-- Power BI dashboard file
+## Power BI Dashboard
 
-Download the Power BI dashboard file (.pbix)
+[Download the Power BI dashboard file (.pbix)](https://github.com/dikshakolvekar2003/Sales-Trend-and-Time-Based-Performance-Analysis-Afficionado-Coffee-Roasters/raw/refs/heads/main/Sales%20Trend%20and%20Time-Based%20Performance%20Analysis%20for%20Afficionado%20Coffee%20Roasters.pbix)
 
-Project explanation video
+## Project Explanation Video
 
 <iframe src="https://drive.google.com/file/d/1xdKIgymHAAv_XnHz7Z8jsDiTzsRXb_9J/preview" width="640" height="360" allow="autoplay"></iframe>
 
-Open the project explanation video in a new tab
+[Open the project explanation video in a new tab](https://drive.google.com/file/d/1xdKIgymHAAv_XnHz7Z8jsDiTzsRXb_9J/view?usp=sharing)
