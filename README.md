@@ -25,3 +25,13 @@ Excel (source data), Power Query (data cleaning and transformation), Power BI wi
 - The `.pbix` file: Power BI dashboard (open it in Power BI Desktop).
 - The research paper PDF and executive summary PDF.
 - The dashboard PDF.
+
+- Power BI dashboard file
+
+Download the Power BI dashboard file (.pbix)
+
+Project explanation video
+
+<iframe src="https://drive.google.com/file/d/1xdKIgymHAAv_XnHz7Z8jsDiTzsRXb_9J/preview" width="640" height="360" allow="autoplay"></iframe>
+
+Open the project explanation video in a new tab
